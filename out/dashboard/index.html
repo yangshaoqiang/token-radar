@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Radar: pre-token protocols ranked by implied launch value</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div>
+    <h1>Token Radar</h1>
+    <p class="sub">Pre-token protocols, ranked by what their launch would be worth — fitted from the snapshot, not asserted.</p>
+  </div>
+  <div class="meta" id="meta"></div>
+</header>
+<nav class="tabs" id="tabs">
+  <button data-view="board" class="active">Board</button>
+  <button data-view="live">Live tokens</button>
+  <button data-view="setaside">Set aside</button>
+  <button data-view="method">How it works</button>
+</nav>
+<section id="view-board" class="view">
+  <div class="controls">
+    <input id="q" type="search" placeholder="Search name or slug…" aria-label="Search">
+    <select id="f-cat" aria-label="Category"><option value="">All categories</option></select>
+    <select id="f-chain" aria-label="Chain"><option value="">All chains</option></select>
+    <select id="f-verdict" aria-label="Farm verdict">
+      <option value="">FARM and WATCH</option>
+      <option value="FARM">FARM only</option>
+      <option value="WATCH">WATCH only</option>
+    </select>
+    <label class="chk"><input id="f-watch" type="checkbox"> Watchlist only</label>
+    <span class="count" id="count"></span>
+  </div>
+  <div class="tablewrap">
+    <table id="board">
+      <thead><tr>
+        <th data-sort="rank">#</th>
+        <th data-sort="name">Protocol</th>
+        <th data-sort="category">Category</th>
+        <th data-sort="chains">Chains</th>
+        <th data-sort="tvl_usd" class="num">TVL</th>
+        <th data-sort="change_7d" class="num">7d</th>
+        <th data-sort="age_days" class="num">Age</th>
+        <th data-sort="fitted_value_usd" class="num">Fitted value</th>
+        <th data-sort="launch_odds" class="num">Launch odds</th>
+        <th data-sort="implied_value_usd" class="num">Implied value</th>
+        <th data-sort="verdict">Farm</th>
+      </tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+  <p class="note">Click a row for the full breakdown and farm plan. Implied value = fitted launch value × launch odds. Ranks are by implied value, highest first.</p>
+</section>
+<section id="view-live" class="view" hidden>
+  <h2>Live tokens — the market's own values</h2>
+  <p>These protocols already trade, so the board never ranks them as launches. The top 24 by market cap are shown here; the rest are in Set aside.</p>
+  <div class="tablewrap"><table id="live">
+    <thead><tr><th>Protocol</th><th>Category</th><th class="num">TVL</th><th class="num">Market cap</th><th class="num">mcap / TVL</th><th class="num">7d</th></tr></thead>
+    <tbody id="live-rows"></tbody>
+  </table></div>
+</section>
+<section id="view-setaside" class="view" hidden>
+  <h2>Set aside — every protocol accounted for</h2>
+  <p id="setaside-summary"></p>
+  <div class="controls"><input id="q2" type="search" placeholder="Search set-aside…" aria-label="Search set aside"></div>
+  <div class="tablewrap"><table id="setaside">
+    <thead><tr><th>Protocol</th><th>Category</th><th class="num">TVL</th><th>Why it is not ranked</th></tr></thead>
+    <tbody id="setaside-rows"></tbody>
+  </table></div>
+</section>
+<section id="view-method" class="view" hidden>
+  <h2>How this radar works</h2>
+  <div id="method"></div>
+</section>
+<section id="detail" class="detail" hidden></section>
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
