@@ -43,7 +43,7 @@ body {
   color: var(--muted);
 }
 .tabs button.active { background: var(--card); color: var(--ink); font-weight: 600; }
-.view { background: var(--card); margin: 0 32px 32px; padding: 20px 24px 28px; border: 1px solid var(--line); border-radius: 0 8px 8px 8px; }
+.view { background: var(--card); margin: 0 24px 24px; padding: 20px 20px 24px; border: 1px solid var(--line); border-radius: 0 8px 8px 8px; }
 .view h2 { margin: 0 0 8px; font-size: 20px; }
 .view p { color: var(--muted); max-width: 860px; }
 .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 4px 0 14px; }
@@ -55,7 +55,9 @@ body {
 .count { margin-left: auto; color: var(--muted); font-size: 13px; }
 .tablewrap { overflow-x: auto; }
 table { width: 100%; border-collapse: collapse; font-size: 14px; }
-th, td { padding: 8px 10px; border-bottom: 1px solid var(--line); text-align: left; white-space: nowrap; }
+th, td { padding: 7px 6px; border-bottom: 1px solid var(--line); text-align: left; white-space: nowrap; }
+/* Let the wide text columns wrap so all 11 board columns fit a 1440px shot. */
+#board td:nth-child(2), #board td:nth-child(3), #board td:nth-child(4) { white-space: normal; }
 th { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.4px; cursor: pointer; user-select: none; }
 th.num, td.num { text-align: right; font-family: var(--mono); font-size: 13px; }
 tbody tr { cursor: pointer; }
@@ -72,24 +74,24 @@ tbody tr.watch { background: #f7f5ef; }
 .note { font-size: 13px; color: var(--muted); }
 .detail {
   position: fixed; inset: 0; background: rgba(20, 26, 38, 0.55);
-  display: flex; justify-content: center; align-items: flex-start; overflow-y: auto; padding: 40px 16px; z-index: 10;
+  display: flex; justify-content: center; align-items: flex-start; overflow-y: auto; padding: 16px; z-index: 10;
 }
 .detail .card {
   background: var(--card); border-radius: 12px; max-width: 780px; width: 100%;
-  padding: 24px 28px 28px; box-shadow: 0 12px 40px rgba(0, 0, 0, 0.25);
+  padding: 18px 24px 20px; box-shadow: 0 12px 40px rgba(0, 0, 0, 0.25);
 }
 .detail h2 { margin: 0; font-size: 24px; }
 .detail .slugline { color: var(--muted); font-family: var(--mono); font-size: 13px; }
-.detail h3 { margin: 22px 0 8px; font-size: 15px; text-transform: uppercase; letter-spacing: 0.5px; color: var(--teal); }
-.kv { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px 16px; margin: 12px 0; }
-.kv div { background: var(--paper); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; }
+.detail h3 { margin: 14px 0 8px; font-size: 15px; text-transform: uppercase; letter-spacing: 0.5px; color: var(--teal); }
+.kv { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px 12px; margin: 10px 0; }
+.kv div { background: var(--paper); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; }
 .kv .k { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.4px; }
-.kv .v { font-size: 18px; font-weight: 650; font-family: var(--mono); }
+.kv .v { font-size: 17px; font-weight: 650; font-family: var(--mono); }
 .kv .v small { font-size: 12px; color: var(--muted); font-weight: 400; }
 .steps { margin: 0; padding-left: 20px; }
-.steps li { margin: 8px 0; }
+.steps li { margin: 6px 0; }
 .steps .cost { color: var(--muted); font-size: 13px; }
-.verdict { border-radius: 8px; padding: 12px 14px; margin-top: 14px; font-size: 14px; }
+.verdict { border-radius: 8px; padding: 10px 12px; margin-top: 10px; font-size: 14px; }
 .verdict.farm { background: var(--amber-soft); }
 .verdict.watch { background: var(--red-soft); }
 .close { float: right; border: 1px solid var(--line); background: #fff; border-radius: 6px; padding: 6px 12px; cursor: pointer; font: inherit; }
