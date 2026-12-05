@@ -535,7 +535,7 @@ export function farmPlan(
     stepText(`Hold the position for at least ${hold} days so the activity is counted in more than one snapshot.`, `the $${capital} stays in the position`, `${hold} days`),
     stepText("Before you withdraw, open the protocol's own points or rewards page and claim only from the link it publishes.", 'no fee to check, and never pay to claim', '10 minutes'),
     stepText(
-      `Verdict: ${verdict} — ${reason}. The plan costs $${gasTotal.toFixed(2)} of gas and about ${hours} hours; it pays for itself if the airdrop is worth at least $${breakEven.toFixed(2)}, which is ${(breakEvenPct * 100).toFixed(3)}% of the implied value.`,
+      `Verdict: ${verdict} — ${reason}. The plan costs $${gasTotal.toFixed(2)} of gas and about ${hours} hours; it pays for itself if the airdrop is worth at least $${breakEven.toFixed(2)}, which is ${breakEvenPct * 100 < 0.001 ? '<0.001' : (breakEvenPct * 100).toFixed(3)}% of the implied value.`,
       `$${gasTotal.toFixed(2)} of gas in all`,
       `about ${hours} hours over ${hold} days`,
     ),

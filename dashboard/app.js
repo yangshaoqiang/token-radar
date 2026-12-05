@@ -139,7 +139,7 @@
       '<ol class="steps">' + r.farm.steps.map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('') + '</ol>' +
       '<div class="verdict ' + r.farm.verdict.toLowerCase() + '"><b>' + r.farm.verdict + '</b> — ' + esc(r.farm.verdict_reason) +
       '. Capital $' + r.farm.capital_usd + ' · gas $' + r.farm.gas_usd.toFixed(2) + ' · about ' + r.farm.hours + ' hours over ' + r.farm.hold_days +
-      ' days · break-even airdrop $' + r.farm.break_even_usd.toFixed(2) + ' (' + (r.farm.break_even_pct * 100).toFixed(3) + '% of implied value).</div>' +
+      ' days · break-even airdrop $' + r.farm.break_even_usd.toFixed(2) + ' (' + (r.farm.break_even_pct * 100 < 0.001 ? '<0.001' : (r.farm.break_even_pct * 100).toFixed(3)) + '% of implied value).</div>' +
       '</div>';
     $('detail').hidden = false;
     $('d-close').addEventListener('click', closeDetail);
