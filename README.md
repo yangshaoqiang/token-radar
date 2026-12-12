@@ -1,7 +1,8 @@
 # Token Radar — a pre-token radar built from the snapshot itself
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/token-radar-01/)
-[![make.fun leaderboard](https://img.shields.io/badge/make.fun-leaderboard-blue)](https://make.fun/bounty/token-radar-01/leaderboard)
+[![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/yangshaoqiang/token-radar/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/yangshaoqiang/token-radar/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
 [![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 A ranked board of 226 pre-token DeFi protocols, each with an **implied value in USD**
